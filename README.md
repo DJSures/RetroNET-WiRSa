@@ -4,7 +4,7 @@
 
 This firmware turns a [RetroDisks WiRSa v3](https://github.com/nullvalue0/WiRSa), a small ESP32 board with a serial port, into a
 [PC RetroNET](https://retronet.ca) server. Plug it into an old PC, and that PC can search more than 100,000 programs from before the year 2000, read about
-them, download them and run them. It needs no network card, no TCP/IP, and no modern computer beside it.
+them, download them and run them. All self-contained in the WiRSa!
 
 ![An old computer on a desk at night. Its screen shows the main menu of PC RetroNET.](docs/images/hero.jpg)
 
