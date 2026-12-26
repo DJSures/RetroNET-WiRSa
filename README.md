@@ -10,7 +10,7 @@ them, download them and run them. It needs no network card, no TCP/IP, and no mo
 
 > [!NOTE]
 > The firmware is new. It passes its tests in an emulated ESP32, together with the real programs for DOS and Windows 95, but it has **not run on a
-> real board yet**. If you try it, please open an issue and say how it went.
+> real board yet**. I don't have one of these modeles so I can't test it. If you try it, please open an issue and say how it went.
 
 ## Contents
 
@@ -62,11 +62,9 @@ flowchart LR
 The software comes from the Internet Archive, SimTel, the DOS Games Archive, CD.TEXTFILES.COM and the VOGONS Driver Library: games,
 applications, drivers, utilities, programming tools, shareware discs and magazines, all released by the end of 1999.
 
-It costs nothing, and there is no account.
-
 ## What it looks like
 
-These are real screens of the clients, connected to this firmware over an (emulated) serial cable.
+These are screenshots of the clients, connected to this firmware over a serial cable. This is through the ESP32 emulator because I don't have a WiRSa to try it with.
 
 | | |
 | :---: | :---: |
@@ -86,7 +84,7 @@ These are real screens of the clients, connected to this firmware over an (emula
 
 ## Step 1: Put the firmware on the board
 
-This replaces the firmware that is on the board. See [how to go back](#going-back-to-the-original-firmware).
+This replaces the firmware that is on the board. See [how to go back](#going-back-to-the-original-firmware) if you need to restore the original firmware for wifi bbs modem capability.
 
 1. Install the [Arduino IDE 2](https://www.arduino.cc/en/software). In its Boards Manager, install **esp32** by Espressif Systems. It brings the tool
    that writes to the board.
